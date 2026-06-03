@@ -6,8 +6,8 @@
       <h1>Qatar's Trusted Security Partner <span class="highlight">Since 2005</span></h1>
       <p class="hero-subtitle">End-to-end low current systems — CCTV, Access Control, BMS, ELV, and smart automation for government, commercial, and residential projects.</p>
       <div class="hero-ctas">
-        <a href="/contact/" class="btn btn-primary">Request a Quote</a>
-        <a href="/projects/" class="btn btn-outline-light">View Our Projects</a>
+        <a href="{{ "contact/" | relURL }}" class="btn btn-primary">Request a Quote</a>
+        <a href="{{ "projects/" | relURL }}" class="btn btn-outline-light">View Our Projects</a>
       </div>
     </div>
   </div>
@@ -41,7 +41,7 @@
     <h2>About Starfox Security System</h2>
     <p>Starfox was established in 2005 with a focused aim at becoming a leading low current systems integrator in Qatar and regional markets. We provide BMS, GRMS, Audio Video, Control, Automation, and Security Solutions.</p>
     <p>Our valuable experience and professionalism set the company as a key reference leader with high customer satisfaction across military, financial, medical, shopping, residential, and commercial sectors.</p>
-    <a href="/about/" class="btn btn-outline">Learn More About Us</a>
+    <a href="{{ "about/" | relURL }}" class="btn btn-outline">Learn More About Us</a>
   </div>
 </section>
 
@@ -92,7 +92,7 @@
       </div>
     </div>
     <div class="text-center">
-      <a href="/solutions/" class="btn btn-primary">View All Solutions</a>
+      <a href="{{ "solutions/" | relURL }}" class="btn btn-primary">View All Solutions</a>
     </div>
   </div>
 </section>
@@ -119,7 +119,7 @@
       </div>
     </div>
     <div class="text-center">
-      <a href="/services/" class="btn btn-outline">View All Services</a>
+      <a href="{{ "services/" | relURL }}" class="btn btn-outline">View All Services</a>
     </div>
   </div>
 </section>
@@ -129,14 +129,10 @@
     <h2>Our Partners</h2>
     <p class="section-subtitle">Trusted relationships with global technology leaders</p>
     <div class="partner-logos">
-      <div class="partner-logo"><img src="/images/partners/01.png" alt="Partner" loading="lazy"></div>
-      <div class="partner-logo"><img src="/images/partners/02.png" alt="Partner" loading="lazy"></div>
-      <div class="partner-logo"><img src="/images/partners/03.png" alt="Partner" loading="lazy"></div>
-      <div class="partner-logo"><img src="/images/partners/04.png" alt="Partner" loading="lazy"></div>
-      <div class="partner-logo"><img src="/images/partners/05.png" alt="Partner" loading="lazy"></div>
-      <div class="partner-logo"><img src="/images/partners/06.png" alt="Partner" loading="lazy"></div>
-      <div class="partner-logo"><img src="/images/partners/07.png" alt="Partner" loading="lazy"></div>
-      <div class="partner-logo"><img src="/images/partners/09.png" alt="Partner" loading="lazy"></div>
+      {{ $partners := slice "01" "02" "03" "04" "05" "06" "07" "09" "10" "11" "12" "13" "14" "15" "16" "17" "18" }}
+      {{ range $partners }}
+      <div class="partner-logo"><img src="{{ printf "images/partners/%s.png" . | relURL }}" alt="Partner" loading="lazy"></div>
+      {{ end }}
     </div>
   </div>
 </section>
@@ -145,7 +141,7 @@
   <div class="container">
     <h2>Ready to Secure Your Facility?</h2>
     <p>Contact us for a free consultation and site assessment.</p>
-    <a href="/contact/" class="btn btn-primary btn-lg">Get in Touch</a>
+    <a href="{{ "contact/" | relURL }}" class="btn btn-primary btn-lg">Get in Touch</a>
   </div>
 </section>
 {{ end }}
