@@ -1,7 +1,7 @@
 baseURL = "https://starfoxsecu.com/"
 languageCode = "en-us"
 title = "Starfox Security System | Qatar's Trusted Security Partner Since 2005"
-theme = ""
+# no theme — custom layouts only
 enableRobotsTXT = true
 
 [params]
