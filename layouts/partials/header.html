@@ -1,0 +1,18 @@
+<header class="site-header">
+  <div class="container">
+    <a href="/" class="logo">
+      <img src="/images/logo_main.png" alt="Starfox Security System" onerror="this.style.display='none'">
+      <span class="logo-text">Starfox <span class="logo-highlight">Secu</span></span>
+    </a>
+    <button class="mobile-toggle" aria-label="Menu" onclick="document.querySelector('.nav-main').classList.toggle('open')">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-main">
+      <ul>
+        {{ range .Site.Menus.main }}
+        <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+    </nav>
+  </div>
+</header>
